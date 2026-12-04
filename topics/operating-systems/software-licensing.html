@@ -120,10 +120,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../_assets/css/styles.css">
 <meta property="og:title" content="Software Licensing – Technical Support">
 <meta property="og:description" content="EULAs, license types, and free vs.&nbsp;open-source vs.&nbsp;proprietary software">
-<meta property="og:image" content="https://John-Abbott-College.github.io/1N6-Notes/_assets/favicons/favicon-32x32.png">
+<meta property="og:image" content="https://John-Abbott-College.github.io/1N6-Notes/topics/operating-systems/_assets/software_license/eula_fotnite.png">
 <meta property="og:site_name" content="Technical Support">
-<meta property="og:image:height" content="32">
-<meta property="og:image:width" content="32">
 </head>
 
 <body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -564,6 +562,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#shareware" id="toc-shareware" class="nav-link" data-scroll-target="#shareware">Shareware</a></li>
   <li><a href="#public-domain-software" id="toc-public-domain-software" class="nav-link" data-scroll-target="#public-domain-software">Public Domain Software</a></li>
   </ul></li>
+  <li><a href="#large-language-model-subscriptions" id="toc-large-language-model-subscriptions" class="nav-link" data-scroll-target="#large-language-model-subscriptions">Large Language Model Subscriptions</a>
+  <ul>
+  <li><a href="#what-kind-of-license" id="toc-what-kind-of-license" class="nav-link" data-scroll-target="#what-kind-of-license">What kind of license?</a></li>
+  <li><a href="#token-based-pricing" id="toc-token-based-pricing" class="nav-link" data-scroll-target="#token-based-pricing">Token-based pricing</a></li>
+  <li><a href="#the-real-cost-of-ai" id="toc-the-real-cost-of-ai" class="nav-link" data-scroll-target="#the-real-cost-of-ai">The real cost of AI</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -586,7 +590,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 27, 2026</p>
+      <p class="date-modified">December 4, 2026</p>
     </div>
   </div>
     
@@ -612,7 +616,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul>
 <li><strong>Describe</strong> what a software license and an End User License Agreement (EULA) are</li>
 <li><strong>Differentiate</strong> between perpetual and term (subscription) licenses</li>
-<li><strong>Explain</strong> volume/site licenses and secondary use rights</li>
 <li><strong>Describe</strong> license keys, activation and deactivation</li>
 <li><strong>Differentiate</strong> between free, open-source, proprietary, freeware, shareware and public domain software</li>
 <li><strong>Explain</strong> copyright, copyleft and the GNU General Public License (GPL)</li>
@@ -675,6 +678,12 @@ Note
 <li>What additional software can the company install on your computer?</li>
 </ul>
 <p>EULAs are written in <strong>legal language</strong> and are often hard to understand. Use <a href="https://tldrlegal.com/" target="_blank">tldrlegal.com</a> to look up software licenses explained in plain English.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="_assets/software_license/eula_fotnite.png" class="img-fluid figure-img" style="width:60.0%"></p>
+<figcaption>Fornite’s unreadable EULA</figcaption>
+</figure>
+</div>
 </section>
 <section id="license-terms" class="level1">
 <h1>License Terms</h1>
@@ -956,6 +965,48 @@ Note
 <p>Most free software is <strong>not</strong> in the public domain: it is copyrighted, and the copyright holders have legally given everyone permission to use it freely through a <strong>free software license</strong>.</p>
 </div>
 </div>
+</section>
+</section>
+<section id="large-language-model-subscriptions" class="level1">
+<h1>Large Language Model Subscriptions</h1>
+<p>Every AI company offers a variety of subscription types based on the usage, the AI model, the resources allocated, often quantified in “tokens”. Most of those companies offer free versions of their product, paid consumer subscriptions, enterprise subscriptions or pay-as-you-go subscriptions.</p>
+<p>These subscriptions can cost a large amount of money in tokens for organizations!</p>
+<section id="what-kind-of-license" class="level3">
+<h3 class="anchored" data-anchor-id="what-kind-of-license">What kind of license?</h3>
+<p>LLMs are sometimes proprietary software and sometimes open source (such as DeepSeek, Google’s Gemma 4, Meta’s Lama which is open weight).</p>
+</section>
+<section id="token-based-pricing" class="level3">
+<h3 class="anchored" data-anchor-id="token-based-pricing">Token-based pricing</h3>
+<p>LLM models work based on tokenized text prompts (as well as other data that gets converted to tokens). A <strong>token</strong> is a number that represents a word, part of a word, punctuation or characters. In an (oversimplified) nutshell, LLMs are sophisticated mathematical models trained to predict the next most likely token given a list of previously seen tokens.</p>
+<p>As OpenAI explains it:</p>
+<p>When you send text to a model:</p>
+<ol type="1">
+<li><p>The text is divided into tokens.</p></li>
+<li><p>The model processes those tokens.</p></li>
+<li><p>The model generates output tokens. These can include the text you receive and, for reasoning models, internal reasoning tokens that aren’t shown as answer text.</p></li>
+</ol>
+<p>How many words represent how many tokens? According to the same source by OpenAI:</p>
+<ul>
+<li><p>1 token is approximately 4 characters.</p></li>
+<li><p>1 token is approximately three-quarters of a word.</p></li>
+<li><p>100 tokens are approximately 75 words.</p></li>
+</ul>
+<p>Source: <a href="https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens">Understanding and counting tokens</a></p>
+<p>I tried their <a href="https://platform.openai.com/tokenizer">tokenizer tool</a> to figure out how many tokens this prompt would require:</p>
+<p><img src="_assets/software_license/tokenizer.png" class="img-fluid" style="width:80.0%"></p>
+</section>
+<section id="the-real-cost-of-ai" class="level3">
+<h3 class="anchored" data-anchor-id="the-real-cost-of-ai">The real cost of AI</h3>
+<p>For a regular consumer, they can typically use the free tier or purchase a license at a flat monthly rate which allows them to use an LLM model within a certain usage limit.</p>
+<p>For organizations or developers who wish to integrate “AI” into a product, they can purchase a token-based API subscription. They will then get charged based on their usage of tokens.</p>
+<blockquote class="blockquote">
+<p>An API is a piece of software that connects an app or program to another program, in this case, an LLM running on AI servers.</p>
+</blockquote>
+<p>OpenAI, for example, will charge an amount in $ per 1M tokens used through their API and the prices vary based on the model and other parameters:</p>
+<p><a href="https://developers.openai.com/api/docs/pricing?latest-pricing=flex&amp;context-length=short">OpenAI Price Chart</a></p>
+<p>The good news is that token prices are going down!</p>
+<p>The bad news is that people and AI are consuming exponentially more tokens! That is not even taking into account the energy and resource consumption!</p>
+<p><img src="https://www.alger.com/AlgerImages/AOM-Mapping-AI-Momentum-Chart.jpg" class="img-fluid"></p>
 
 
 </section>

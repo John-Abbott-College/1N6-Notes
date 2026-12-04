@@ -224,6 +224,7 @@
 <li><a href="#/free-and-open-source-software" id="/toc-free-and-open-source-software">Free and Open-Source Software</a></li>
 <li><a href="#/copyright-and-copyleft" id="/toc-copyright-and-copyleft">Copyright and Copyleft</a></li>
 <li><a href="#/other-types-of-software-licenses" id="/toc-other-types-of-software-licenses">Other Types of Software Licenses</a></li>
+<li><a href="#/large-language-model-subscriptions" id="/toc-large-language-model-subscriptions">Large Language Model Subscriptions</a></li>
 </ul>
 </nav>
 </section>
@@ -240,7 +241,6 @@
 <ul>
 <li><strong>Describe</strong> what a software license and an End User License Agreement (EULA) are</li>
 <li><strong>Differentiate</strong> between perpetual and term (subscription) licenses</li>
-<li><strong>Explain</strong> volume/site licenses and secondary use rights</li>
 <li><strong>Describe</strong> license keys, activation and deactivation</li>
 <li><strong>Differentiate</strong> between free, open-source, proprietary, freeware, shareware and public domain software</li>
 <li><strong>Explain</strong> copyright, copyleft and the GNU General Public License (GPL)</li>
@@ -306,7 +306,8 @@
 <li>What additional software can the company install on your computer?</li>
 </ul>
 <p>EULAs are written in <strong>legal language</strong> and are often hard to understand. Use <a href="https://tldrlegal.com/" target="_blank">tldrlegal.com</a> to look up software licenses explained in plain English.</p>
-</section>
+
+<img data-src="_assets/software_license/eula_fotnite.png" style="width:60.0%" class="r-stretch quarto-figure-center"><p class="caption">Fornite’s unreadable EULA</p></section>
 
 <section>
 <section id="license-terms" class="title-slide slide level1 center">
@@ -600,9 +601,46 @@ When you want to stop using software on one computer and start using it on anoth
 </div>
 </div>
 </div>
-
-
 </section></section>
+<section class="scrollable">
+<section id="large-language-model-subscriptions" class="title-slide slide level1 center">
+<h1>Large Language Model Subscriptions</h1>
+<p>Every AI company offers a variety of subscription types based on the usage, the AI model, the resources allocated, often quantified in “tokens”. Most of those companies offer free versions of their product, paid consumer subscriptions, enterprise subscriptions or pay-as-you-go subscriptions.</p>
+<p>These subscriptions can cost a large amount of money in tokens for organizations!</p>
+</section>
+<h3 id="what-kind-of-license">What kind of license?</h3>
+<p>LLMs are sometimes proprietary software and sometimes open source (such as DeepSeek, Google’s Gemma 4, Meta’s Lama which is open weight).</p>
+<h3 id="token-based-pricing">Token-based pricing</h3>
+<p>LLM models work based on tokenized text prompts (as well as other data that gets converted to tokens). A <strong>token</strong> is a number that represents a word, part of a word, punctuation or characters. In an (oversimplified) nutshell, LLMs are sophisticated mathematical models trained to predict the next most likely token given a list of previously seen tokens.</p>
+<p>As OpenAI explains it:</p>
+<p>When you send text to a model:</p>
+<ol type="1">
+<li><p>The text is divided into tokens.</p></li>
+<li><p>The model processes those tokens.</p></li>
+<li><p>The model generates output tokens. These can include the text you receive and, for reasoning models, internal reasoning tokens that aren’t shown as answer text.</p></li>
+</ol>
+<p>How many words represent how many tokens? According to the same source by OpenAI:</p>
+<ul>
+<li><p>1 token is approximately 4 characters.</p></li>
+<li><p>1 token is approximately three-quarters of a word.</p></li>
+<li><p>100 tokens are approximately 75 words.</p></li>
+</ul>
+<p>Source: <a href="https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens">Understanding and counting tokens</a></p>
+<p>I tried their <a href="https://platform.openai.com/tokenizer">tokenizer tool</a> to figure out how many tokens this prompt would require:</p>
+<p><img data-src="_assets/software_license/tokenizer.png" style="width:80.0%"></p>
+<h3 id="the-real-cost-of-ai">The real cost of AI</h3>
+<p>For a regular consumer, they can typically use the free tier or purchase a license at a flat monthly rate which allows them to use an LLM model within a certain usage limit.</p>
+<p>For organizations or developers who wish to integrate “AI” into a product, they can purchase a token-based API subscription. They will then get charged based on their usage of tokens.</p>
+<blockquote>
+<p>An API is a piece of software that connects an app or program to another program, in this case, an LLM running on AI servers.</p>
+</blockquote>
+<p>OpenAI, for example, will charge an amount in $ per 1M tokens used through their API and the prices vary based on the model and other parameters:</p>
+<p><a href="https://developers.openai.com/api/docs/pricing?latest-pricing=flex&amp;context-length=short">OpenAI Price Chart</a></p>
+<p>The good news is that token prices are going down!</p>
+<p>The bad news is that people and AI are consuming exponentially more tokens! That is not even taking into account the energy and resource consumption!</p>
+<p><img data-src="https://www.alger.com/AlgerImages/AOM-Mapping-AI-Momentum-Chart.jpg"></p>
+
+</section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
